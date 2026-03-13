@@ -1,7 +1,7 @@
 [project]
 name = "eaap-gen-ai-chat-discord-bot"
 version = "0.1.0"
-description = "Add your description here"
+description = "A Discord bot powered by OpenAI's Generative AI for conversational interactions in Discord servers."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
